@@ -1,0 +1,601 @@
+student_id,country,city,program,year_of_study,study_mode,scholarship,attendance_percent,weekly_study_hours,internship_completed,teamwork_score,digital_skills_score,semester_grade,career_interest,tuition_paid_usd,is_synthetic
+CABS001,Uzbekistan,Samarkand,Marketing,2,Full-time,0,75,13.6,0,4.9,5.0,66,Consulting,5750,0
+CABS002,Kazakhstan,Almaty,Management,4,Full-time,0,78,6.1,1,7.5,7.6,78,Entrepreneurship,5750,0
+CABS003,Tajikistan,Kulob,Finance,1,Full-time,1,89,9.2,0,9.0,6.9,84,Banking,4150,0
+CABS004,Kazakhstan,Astana,Finance,1,Full-time,1,94,11.6,0,7.3,9.0,80,Banking,3700,0
+CABS005,Kazakhstan,Shymkent,Management,1,Part-time,0,77,7.8,0,6.9,5.2,69,Banking,3850,0
+CABS006,Kazakhstan,Almaty,Business Analytics,1,Full-time,0,78,8.6,0,6.8,8.6,71,Data Analytics,6600,0
+CABS007,Turkmenistan,Turkmenabat,Marketing,1,Full-time,1,79,12.2,0,4.3,8.6,79,Consulting,3400,0
+CABS008,Kyrgyzstan,Bishkek,Finance,4,Full-time,0,89,8.5,1,5.7,4.5,75,Entrepreneurship,6650,0
+CABS009,Kazakhstan,Almaty,Finance,1,Full-time,0,85,10.7,0,7.2,5.8,72,Banking,6100,0
+CABS010,Kazakhstan,Astana,Finance,3,Full-time,1,94,10.4,0,7.3,4.6,80,Entrepreneurship,3600,0
+CABS011,Kazakhstan,Shymkent,Business Analytics,4,Full-time,0,75,9.8,1,4.9,7.9,66,Banking,6300,0
+CABS012,Uzbekistan,Samarkand,Business Analytics,3,Full-time,0,84,15.2,1,6.4,7.1,77,Consulting,6000,0
+CABS013,Kazakhstan,Almaty,Marketing,1,Full-time,0,85,8.4,0,6.0,6.7,72,Marketing,5600,0
+CABS014,Uzbekistan,Bukhara,Business Analytics,2,Full-time,1,80,11.1,1,5.4,6.3,75,Data Analytics,4050,0
+CABS015,Uzbekistan,Tashkent,Business Analytics,1,Full-time,0,74,11.4,0,6.6,5.5,64,Banking,7050,0
+CABS016,Kazakhstan,Astana,Business Analytics,3,Part-time,0,71,12.2,1,7.0,6.4,71,Data Analytics,5500,0
+CABS017,Kyrgyzstan,Bishkek,Business Analytics,1,Full-time,1,84,16.5,0,4.2,6.9,84,Banking,3750,0
+CABS018,Kazakhstan,Astana,Entrepreneurship,3,Full-time,0,84,,1,7.7,5.4,76,Operations,5650,0
+CABS019,Turkmenistan,Turkmenabat,Management,2,Full-time,0,72,8.3,0,7.0,5.3,61,Consulting,5250,0
+CABS020,Uzbekistan,Tashkent,Finance,3,Part-time,0,85,13.5,1,6.6,7.2,73,Consulting,5300,0
+CABS021,Kyrgyzstan,Bishkek,Business Analytics,1,Full-time,1,99,14.7,0,6.4,8.3,93,Data Analytics,3750,0
+CABS022,Uzbekistan,Samarkand,Finance,4,Full-time,0,82,9.9,1,7.7,6.0,72,Entrepreneurship,6450,0
+CABS023,Uzbekistan,Samarkand,Finance,4,Full-time,0,88,11.3,0,8.6,6.7,81,Consulting,5700,0
+CABS024,Kyrgyzstan,Jalal-Abad,Marketing,1,Full-time,0,90,5.9,0,6.3,9.2,71,Operations,5550,0
+CABS025,Kazakhstan,Almaty,Management,3,Full-time,0,83,13.8,0,6.0,3.6,71,Consulting,5100,0
+CABS026,Turkmenistan,Turkmenabat,Business Analytics,2,Full-time,1,85,14.7,0,4.4,6.6,85,Consulting,3750,0
+CABS027,Kyrgyzstan,Osh,Marketing,1,Full-time,0,75,8.9,1,7.7,5.0,64,Entrepreneurship,5350,0
+CABS028,Turkmenistan,Turkmenabat,Marketing,1,Full-time,0,81,6.4,0,5.6,4.9,72,Marketing,5800,0
+CABS029,Kyrgyzstan,Bishkek,Finance,4,Full-time,0,74,8.7,1,3.8,8.3,63,Banking,6200,0
+CABS030,Tajikistan,Dushanbe,Marketing,1,Full-time,1,84,10.2,0,5.0,5.6,72,Marketing,3250,0
+CABS031,Tajikistan,Kulob,Business Analytics,2,Full-time,1,99,11.5,0,6.9,6.4,87,Data Analytics,4150,0
+CABS032,Uzbekistan,Samarkand,Management,4,Full-time,1,82,12.3,1,7.9,6.5,76,Consulting,3100,0
+CABS033,Uzbekistan,Tashkent,Entrepreneurship,3,Full-time,0,67,10.7,1,6.1,6.6,69,Entrepreneurship,5550,0
+CABS034,Tajikistan,Dushanbe,Finance,1,Full-time,1,85,12.1,0,8.3,9.8,80,Entrepreneurship,3650,0
+CABS035,Turkmenistan,Mary,Management,2,Full-time,0,75,12.8,0,8.0,5.9,69,Consulting,6150,0
+CABS036,Uzbekistan,Bukhara,Management,1,Part-time,0,58,12.2,0,6.4,5.2,68,Entrepreneurship,4850,0
+CABS037,Kazakhstan,Shymkent,Marketing,2,Full-time,1,67,10.6,1,6.6,6.2,62,Consulting,3550,0
+CABS038,Tajikistan,Kulob,Management,2,Full-time,0,85,6.7,0,6.0,6.0,63,Operations,5850,0
+CABS039,Uzbekistan,Tashkent,Business Analytics,1,Full-time,0,82,9.7,0,7.5,8.6,73,Data Analytics,6500,0
+CABS040,Tajikistan,Dushanbe,Finance,4,Full-time,0,79,11.4,1,6.7,6.8,72,Consulting,6350,0
+CABS041,Kazakhstan,Almaty,Marketing,4,Full-time,0,77,11.0,1,5.5,4.0,76,Entrepreneurship,5450,0
+CABS042,Uzbekistan,Bukhara,Management,2,Full-time,0,92,5.3,0,5.2,5.8,74,Operations,5350,0
+CABS043,Uzbekistan,Samarkand,Finance,3,Full-time,0,76,11.6,1,6.3,5.4,74,Entrepreneurship,6300,0
+CABS044,Kazakhstan,Almaty,Finance,3,Full-time,1,83,8.8,1,6.9,3.0,72,Consulting,4100,0
+CABS045,Turkmenistan,Mary,Finance,2,Part-time,0,90,8.9,0,6.8,7.4,74,Banking,4600,0
+CABS046,Kyrgyzstan,Osh,Business Analytics,2,Full-time,1,79,7.4,1,7.2,6.7,74,Data Analytics,3750,0
+CABS047,Kyrgyzstan,Osh,Business Analytics,3,Part-time,0,73,11.8,1,6.6,6.7,71,Banking,5850,0
+CABS048,Tajikistan,Khujand,Business Analytics,1,Part-time,0,70,14.6,0,6.6,7.3,84,Banking,5450,0
+CABS049,Turkmenistan,Turkmenabat,Marketing,4,Part-time,0,72,9.3,1,7.3,6.8,70,Consulting,4750,0
+CABS050,Uzbekistan,Tashkent,Management,3,Full-time,0,86,7.5,0,5.8,7.8,65,Consulting,6150,0
+CABS051,Kyrgyzstan,Osh,Business Analytics,4,Full-time,0,72,17.3,0,6.0,7.6,68,Consulting,7000,0
+CABS052,Kazakhstan,Almaty,Finance,3,Full-time,0,84,7.2,1,7.1,8.8,75,Banking,6650,0
+CABS053,Turkmenistan,Mary,Business Analytics,4,Full-time,0,70,9.6,1,5.5,7.3,62,Consulting,6800,0
+CABS054,Kazakhstan,Almaty,Business Analytics,3,Part-time,0,71,8.4,0,8.5,7.7,69,Consulting,5500,0
+CABS055,Tajikistan,Khujand,Business Analytics,2,Full-time,1,92,12.3,0,6.1,9.8,90,Operations,3950,0
+CABS056,Turkmenistan,Turkmenabat,Finance,4,Full-time,0,73,5.5,0,6.3,7.3,69,Entrepreneurship,6250,0
+CABS057,Tajikistan,Dushanbe,Finance,3,Full-time,0,78,11.1,0,6.6,5.3,71,Banking,5850,0
+CABS058,Tajikistan,Khujand,Business Analytics,1,Full-time,0,91,11.5,0,8.8,8.4,77,Consulting,6850,0
+CABS059,Kazakhstan,Almaty,Management,2,Full-time,0,88,7.7,0,7.5,7.0,76,Consulting,5550,0
+CABS060,Kazakhstan,Almaty,Management,4,Part-time,0,76,3.6,1,7.1,4.9,67,Consulting,4850,0
+CABS061,Kazakhstan,Shymkent,Management,1,Full-time,1,99,11.9,1,5.7,7.1,87,Banking,4000,0
+CABS062,Kyrgyzstan,Bishkek,Business Analytics,4,Full-time,0,79,11.9,1,6.8,9.6,84,Consulting,6850,0
+CABS063,Kyrgyzstan,Jalal-Abad,Entrepreneurship,2,Full-time,0,91,9.5,0,7.7,5.7,75,Operations,4850,0
+CABS064,Uzbekistan,Bukhara,Management,1,Full-time,0,96,11.0,0,6.1,3.3,77,Operations,6150,0
+CABS065,Kazakhstan,Astana,Marketing,3,Full-time,0,75,10.2,1,5.4,4.5,70,Consulting,6000,0
+CABS066,Uzbekistan,Samarkand,Business Analytics,4,Full-time,1,84,15.7,1,7.7,8.2,88,Banking,3850,0
+CABS067,Tajikistan,Khujand,Marketing,3,Full-time,1,81,12.6,0,4.5,5.3,71,Marketing,3500,0
+CABS068,Uzbekistan,Samarkand,Business Analytics,3,Full-time,0,92,11.1,1,6.7,7.9,82,Banking,6500,0
+CABS069,Uzbekistan,Bukhara,Management,3,Full-time,0,55,11.8,0,6.8,4.9,63,Consulting,5850,0
+CABS070,Turkmenistan,Ashgabat,Business Analytics,2,Part-time,0,69,11.6,0,7.5,8.3,71,Banking,5850,0
+CABS071,Tajikistan,Kulob,Entrepreneurship,4,Full-time,0,88,7.9,1,5.5,8.0,80,Entrepreneurship,5650,0
+CABS072,Turkmenistan,Ashgabat,Business Analytics,4,Full-time,0,70,11.1,1,7.1,8.0,66,Consulting,6800,0
+CABS073,Turkmenistan,Turkmenabat,Business Analytics,2,Part-time,1,79,12.0,0,4.8,7.6,76,Banking,3400,0
+CABS074,Kazakhstan,Astana,Business Analytics,1,Full-time,0,75,11.1,0,5.4,6.0,73,Data Analytics,6950,0
+CABS075,Kyrgyzstan,Jalal-Abad,Entrepreneurship,1,Part-time,0,76,13.2,0,6.4,3.8,72,Entrepreneurship,3850,0
+CABS076,Uzbekistan,Bukhara,Finance,1,Full-time,0,92,10.1,0,6.6,4.4,76,Banking,5850,0
+CABS077,Kazakhstan,Shymkent,Finance,1,Part-time,0,65,9.1,0,5.8,8.2,60,Entrepreneurship,5100,0
+CABS078,Tajikistan,Khujand,Entrepreneurship,1,Full-time,0,90,8.4,0,8.2,5.2,74,Marketing,5200,0
+CABS079,Uzbekistan,Tashkent,Management,3,Full-time,0,79,8.6,1,7.5,5.6,70,Banking,5550,0
+CABS080,Turkmenistan,Ashgabat,Marketing,1,Full-time,0,83,8.3,1,8.7,4.9,68,Operations,5200,0
+CABS081,Tajikistan,Dushanbe,Marketing,4,Full-time,0,86,8.8,1,7.7,4.9,71,Entrepreneurship,5500,0
+CABS082,Kazakhstan,Almaty,Finance,4,Full-time,0,76,3.0,1,5.3,8.0,63,Banking,6350,0
+CABS083,Kyrgyzstan,Bishkek,Finance,4,Full-time,0,79,9.4,1,6.9,6.0,69,Data Analytics,6300,0
+CABS084,Tajikistan,Khujand,Management,3,Full-time,0,89,8.2,1,6.5,4.4,68,Operations,6450,0
+CABS085,Kazakhstan,Shymkent,Finance,2,Full-time,0,81,7.2,0,6.2,6.9,78,Entrepreneurship,6300,0
+CABS086,Kazakhstan,Shymkent,Management,1,Full-time,1,82,5.5,0,6.5,7.1,72,Banking,3600,0
+CABS087,Kazakhstan,Almaty,Finance,1,Full-time,1,88,6.6,0,7.2,7.2,71,Consulting,3650,0
+CABS088,Uzbekistan,Tashkent,Finance,2,Full-time,0,89,11.1,1,5.8,5.5,73,Entrepreneurship,6200,0
+CABS089,Uzbekistan,Tashkent,Business Analytics,3,Full-time,1,90,14.1,0,8.5,8.7,82,Operations,4050,0
+CABS090,Uzbekistan,Tashkent,Marketing,2,Full-time,0,67,,0,3.9,5.8,57,Consulting,5200,0
+CABS091,Uzbekistan,Bukhara,Management,1,Full-time,0,98,7.0,0,7.8,6.0,85,Operations,5650,0
+CABS092,Uzbekistan,Bukhara,Management,4,Full-time,1,84,10.5,0,7.7,6.0,79,Banking,3250,0
+CABS093,Kyrgyzstan,Osh,Business Analytics,4,Full-time,1,73,9.8,1,7.0,6.4,74,Data Analytics,3900,0
+CABS094,Kyrgyzstan,Jalal-Abad,Entrepreneurship,2,Full-time,1,72,5.4,0,9.1,7.2,73,Marketing,3300,0
+CABS095,Uzbekistan,Samarkand,Finance,4,Full-time,1,85,11.8,1,5.7,5.3,75,Entrepreneurship,3650,0
+CABS096,Uzbekistan,Tashkent,Business Analytics,3,Part-time,1,93,15.2,0,8.0,5.1,80,Banking,3200,0
+CABS097,Uzbekistan,Samarkand,Finance,2,Full-time,0,75,7.2,0,6.5,7.1,73,Data Analytics,6650,0
+CABS098,Kazakhstan,Almaty,Business Analytics,2,Part-time,1,78,12.8,0,7.3,8.7,79,Consulting,3100,0
+CABS099,Kazakhstan,Shymkent,Business Analytics,1,Part-time,0,84,14.8,0,6.1,6.9,79,Banking,5950,0
+CABS100,Turkmenistan,Turkmenabat,Business Analytics,3,Full-time,0,80,7.0,0,7.6,8.5,66,Operations,6700,0
+CABS101,Uzbekistan,Tashkent,Management,2,Full-time,0,78,7.3,1,6.2,5.7,72,Operations,5800,0
+CABS102,Uzbekistan,Tashkent,Business Analytics,4,Full-time,0,72,11.0,1,5.2,7.7,73,Banking,6800,0
+CABS103,Kyrgyzstan,Bishkek,Marketing,2,Full-time,0,82,6.0,0,7.3,5.3,69,Marketing,5850,0
+CABS104,Kyrgyzstan,Osh,Finance,2,Full-time,1,84,9.4,0,5.8,7.8,69,Entrepreneurship,4150,0
+CABS105,Tajikistan,Dushanbe,Entrepreneurship,3,Part-time,0,82,12.2,0,6.5,5.6,72,Entrepreneurship,4900,0
+CABS106,Kyrgyzstan,Osh,Finance,1,Full-time,0,89,7.7,0,6.6,6.6,73,Consulting,6000,0
+CABS107,Uzbekistan,Tashkent,Business Analytics,1,Full-time,1,78,13.8,0,6.4,4.5,77,Banking,4200,0
+CABS108,Uzbekistan,Tashkent,Business Analytics,2,Part-time,0,66,8.7,0,6.1,8.1,65,Banking,5550,0
+CABS109,Turkmenistan,Mary,Management,1,Full-time,0,73,6.6,0,5.5,5.3,68,Consulting,6200,0
+CABS110,Uzbekistan,Tashkent,Business Analytics,3,Full-time,0,77,11.1,1,5.3,7.3,77,Banking,6700,0
+CABS111,Uzbekistan,Samarkand,Management,3,Part-time,1,83,9.8,1,4.8,8.5,79,Banking,3050,0
+CABS112,Uzbekistan,Tashkent,Finance,3,Full-time,0,77,5.8,1,7.2,6.9,64,Entrepreneurship,7150,0
+CABS113,Tajikistan,Dushanbe,Business Analytics,3,Part-time,0,71,12.3,0,6.5,8.4,75,Operations,6300,0
+CABS114,Uzbekistan,Bukhara,Business Analytics,4,Full-time,0,88,10.3,1,4.9,5.5,78,Banking,6650,0
+CABS115,Uzbekistan,Samarkand,Business Analytics,3,Full-time,0,81,8.9,1,7.4,7.8,67,Consulting,6050,0
+CABS116,Uzbekistan,Samarkand,Finance,3,Full-time,0,80,7.8,0,8.3,8.2,73,Consulting,5950,0
+CABS117,Uzbekistan,Bukhara,Management,4,Part-time,0,80,9.4,0,7.7,6.9,66,Entrepreneurship,5150,0
+CABS118,Kazakhstan,Almaty,Management,2,Part-time,1,91,10.4,1,6.4,4.6,75,Banking,2900,0
+CABS119,Kazakhstan,Shymkent,Marketing,3,Full-time,0,83,11.5,1,5.2,7.2,76,Entrepreneurship,5900,0
+CABS120,Tajikistan,Khujand,Marketing,1,Full-time,1,87,10.7,0,5.1,5.6,76,Consulting,3500,0
+CABS121,Uzbekistan,Bukhara,Business Analytics,4,Full-time,0,88,9.9,1,6.4,6.7,75,Consulting,6750,0
+CABS122,Kyrgyzstan,Osh,Entrepreneurship,1,Full-time,0,76,7.8,0,9.1,8.0,71,Entrepreneurship,4700,0
+CABS123,Turkmenistan,Turkmenabat,Business Analytics,3,Full-time,1,87,13.5,0,8.5,5.8,80,Consulting,4550,0
+CABS124,Kazakhstan,Almaty,Finance,1,Part-time,1,85,14.3,0,5.0,6.2,72,Consulting,2850,0
+CABS125,Turkmenistan,Turkmenabat,Finance,1,Full-time,0,80,11.9,0,5.7,5.0,71,Banking,6400,0
+CABS126,Uzbekistan,Bukhara,Finance,1,Full-time,1,87,13.7,0,5.5,7.4,81,Entrepreneurship,3900,0
+CABS127,Uzbekistan,Bukhara,Marketing,2,Full-time,1,99,6.9,0,6.3,6.4,85,Marketing,3200,0
+CABS128,Turkmenistan,Mary,Business Analytics,3,Full-time,1,82,10.0,1,5.7,10.0,80,Operations,3800,0
+CABS129,Uzbekistan,Samarkand,Business Analytics,2,Full-time,1,88,9.1,1,4.9,7.9,83,Data Analytics,4050,0
+CABS130,Turkmenistan,Ashgabat,Entrepreneurship,1,Part-time,1,84,6.6,0,8.4,9.7,83,Consulting,2450,0
+CABS131,Tajikistan,Kulob,Marketing,2,Full-time,1,76,11.4,0,6.5,4.9,70,Marketing,3250,0
+CABS132,Tajikistan,Dushanbe,Finance,1,Full-time,0,86,9.9,0,7.6,5.9,77,Data Analytics,5800,0
+CABS133,Tajikistan,Kulob,Management,3,Full-time,1,86,13.3,1,8.0,5.6,82,Banking,3350,0
+CABS134,Kyrgyzstan,Bishkek,Marketing,3,Full-time,0,85,3.5,1,5.4,4.8,67,Operations,5400,0
+CABS135,Uzbekistan,Samarkand,Finance,3,Full-time,0,79,6.2,1,8.5,5.6,64,Entrepreneurship,6050,0
+CABS136,Turkmenistan,Ashgabat,Management,1,Full-time,0,80,9.5,0,7.0,5.8,71,Banking,6050,0
+CABS137,Kazakhstan,Astana,Management,1,Full-time,0,87,10.8,0,9.3,4.8,70,Consulting,6000,0
+CABS138,Turkmenistan,Mary,Marketing,3,Full-time,1,99,5.7,0,5.5,8.8,82,Operations,3100,0
+CABS139,Kyrgyzstan,Osh,Entrepreneurship,3,Part-time,0,79,15.4,1,6.9,4.9,72,Consulting,4550,0
+CABS140,Uzbekistan,Tashkent,Finance,1,Full-time,0,74,7.4,0,7.0,5.5,72,Entrepreneurship,6350,0
+CABS141,Kazakhstan,Almaty,Entrepreneurship,1,Part-time,0,69,7.3,0,7.3,7.8,64,Marketing,4150,0
+CABS142,Uzbekistan,Samarkand,Marketing,3,Full-time,1,59,13.2,1,5.2,5.6,69,Entrepreneurship,3450,0
+CABS143,Kyrgyzstan,Osh,Marketing,3,Full-time,1,99,6.1,0,7.0,4.8,80,Entrepreneurship,3400,0
+CABS144,Turkmenistan,Turkmenabat,Marketing,1,Full-time,1,78,,0,5.0,6.1,74,Operations,3450,0
+CABS145,Uzbekistan,Tashkent,Entrepreneurship,1,Full-time,0,82,9.7,0,6.8,5.3,62,Consulting,4950,0
+CABS146,Uzbekistan,Bukhara,Business Analytics,3,Full-time,0,73,13.1,1,5.6,10.0,80,Data Analytics,6200,0
+CABS147,Tajikistan,Khujand,Management,3,Full-time,1,78,10.6,1,5.7,6.4,76,Entrepreneurship,3200,0
+CABS148,Uzbekistan,Samarkand,Finance,4,Part-time,1,83,6.9,1,3.7,10.0,74,Entrepreneurship,3200,0
+CABS149,Turkmenistan,Turkmenabat,Entrepreneurship,2,Full-time,0,76,11.9,0,5.0,4.9,72,Entrepreneurship,5750,0
+CABS150,Tajikistan,Dushanbe,Finance,1,Part-time,0,63,8.2,0,5.3,8.7,66,Data Analytics,5250,0
+CABS151,Tajikistan,Dushanbe,Finance,2,Full-time,0,84,11.2,0,7.2,7.0,79,Data Analytics,6750,0
+CABS152,Uzbekistan,Bukhara,Marketing,4,Full-time,0,82,4.3,1,8.2,6.0,67,Operations,5500,0
+CABS153,Kazakhstan,Almaty,Entrepreneurship,2,Full-time,1,91,13.5,0,4.4,8.3,80,Consulting,3350,0
+CABS154,Tajikistan,Dushanbe,Finance,1,Full-time,0,96,8.7,0,4.5,7.9,84,Consulting,6600,0
+CABS155,Tajikistan,Dushanbe,Marketing,3,Full-time,0,86,9.2,1,8.0,5.7,73,Entrepreneurship,4650,0
+CABS156,Tajikistan,Dushanbe,Finance,3,Full-time,0,80,5.5,0,7.0,6.0,71,Banking,6300,0
+CABS157,Uzbekistan,Bukhara,Finance,1,Part-time,0,75,7.5,0,6.2,6.9,71,Entrepreneurship,5600,0
+CABS158,Kyrgyzstan,Osh,Entrepreneurship,4,Full-time,1,80,10.5,1,7.0,8.9,74,Entrepreneurship,3150,0
+CABS159,Tajikistan,Khujand,Finance,1,Part-time,0,59,7.1,0,8.3,6.0,70,Banking,5100,0
+CABS160,Uzbekistan,Samarkand,Marketing,3,Full-time,0,82,11.2,0,7.7,5.0,77,Marketing,6050,0
+CABS161,Kyrgyzstan,Jalal-Abad,Management,2,Part-time,0,78,10.9,0,8.9,4.2,73,Operations,4550,0
+CABS162,Kazakhstan,Almaty,Business Analytics,4,Part-time,1,71,11.1,0,3.9,6.2,72,Banking,3300,0
+CABS163,Uzbekistan,Samarkand,Marketing,2,Full-time,0,84,10.1,0,7.0,5.7,70,Consulting,5950,0
+CABS164,Uzbekistan,Samarkand,Marketing,2,Full-time,1,75,11.9,0,4.6,6.4,75,Operations,3150,0
+CABS165,Kazakhstan,Almaty,Finance,3,Part-time,0,68,5.1,1,6.3,7.8,63,Data Analytics,4300,0
+CABS166,Uzbekistan,Samarkand,Finance,3,Full-time,0,89,8.8,1,6.1,6.0,75,Banking,6250,0
+CABS167,Tajikistan,Dushanbe,Business Analytics,2,Full-time,0,78,15.6,0,6.7,7.8,77,Operations,6650,0
+CABS168,Kyrgyzstan,Jalal-Abad,Business Analytics,3,Full-time,1,81,10.6,1,7.4,9.2,81,Consulting,3900,0
+CABS169,Kyrgyzstan,Bishkek,Finance,3,Full-time,1,77,12.1,0,5.8,4.9,75,Entrepreneurship,3900,0
+CABS170,Uzbekistan,Tashkent,Finance,2,Full-time,0,80,13.0,1,7.9,5.8,76,Banking,6100,0
+CABS171,Turkmenistan,Ashgabat,Marketing,4,Full-time,0,79,8.5,1,4.9,4.1,62,Marketing,5700,0
+CABS172,Kazakhstan,Shymkent,Finance,1,Part-time,0,70,3.5,0,7.4,5.8,61,Banking,5300,0
+CABS173,Kyrgyzstan,Jalal-Abad,Business Analytics,3,Full-time,1,85,14.1,1,6.3,8.4,85,Banking,3750,0
+CABS174,Turkmenistan,Mary,Finance,4,Full-time,0,80,4.1,0,6.3,8.0,76,Entrepreneurship,6800,0
+CABS175,Kyrgyzstan,Bishkek,Marketing,1,Full-time,1,91,12.5,0,7.3,4.4,75,Consulting,3450,0
+CABS176,Uzbekistan,Tashkent,Management,1,Full-time,0,87,6.3,0,7.4,7.9,70,Entrepreneurship,6000,0
+CABS177,Kazakhstan,Astana,Entrepreneurship,1,Full-time,1,89,10.2,0,6.3,4.7,77,Marketing,3650,0
+CABS178,Kazakhstan,Astana,Finance,4,Part-time,1,91,11.8,0,6.1,7.9,77,Data Analytics,3250,0
+CABS179,Tajikistan,Kulob,Business Analytics,4,Full-time,1,80,13.0,1,8.5,9.0,92,Banking,4200,0
+CABS180,Kazakhstan,Shymkent,Management,1,Full-time,1,82,13.8,0,6.3,7.0,79,Entrepreneurship,3250,0
+CABS181,Uzbekistan,Samarkand,Business Analytics,1,Full-time,0,63,11.5,0,5.1,8.9,63,Banking,7100,0
+CABS182,Tajikistan,Kulob,Finance,4,Full-time,1,88,10.7,0,7.2,6.5,73,Banking,4150,0
+CABS183,Tajikistan,Khujand,Finance,4,Full-time,0,79,6.3,0,8.3,5.8,65,Data Analytics,6150,0
+CABS184,Tajikistan,Khujand,Business Analytics,1,Full-time,0,93,9.4,1,4.8,5.4,68,Consulting,6300,0
+CABS185,Kazakhstan,Astana,Marketing,3,Part-time,0,79,3.6,1,6.5,5.1,66,Marketing,3850,0
+CABS186,Kazakhstan,Shymkent,Management,1,Full-time,0,84,5.7,0,7.8,7.2,72,Entrepreneurship,6300,0
+CABS187,Kyrgyzstan,Bishkek,Finance,1,Full-time,0,91,10.5,0,5.7,6.3,79,Data Analytics,6050,0
+CABS188,Tajikistan,Dushanbe,Business Analytics,2,Full-time,0,80,7.9,0,6.6,9.3,74,Data Analytics,6650,0
+CABS189,Kyrgyzstan,Osh,Marketing,1,Full-time,0,97,8.6,0,5.2,4.7,74,Marketing,5900,0
+CABS190,Kazakhstan,Astana,Business Analytics,3,Part-time,1,82,12.3,1,6.1,10.0,75,Data Analytics,3600,0
+CABS191,Kazakhstan,Almaty,Marketing,4,Full-time,1,82,8.4,1,4.2,3.0,72,Operations,3600,0
+CABS192,Tajikistan,Khujand,Business Analytics,3,Full-time,0,92,5.0,0,7.5,7.8,72,Consulting,7100,0
+CABS193,Tajikistan,Kulob,Management,4,Full-time,0,90,5.9,1,9.2,5.6,74,Banking,5500,0
+CABS194,Tajikistan,Dushanbe,Entrepreneurship,2,Full-time,0,90,12.1,0,6.0,5.0,77,Entrepreneurship,5800,0
+CABS195,Turkmenistan,Ashgabat,Management,2,Full-time,1,94,8.4,1,7.8,5.6,91,Consulting,3350,0
+CABS196,Tajikistan,Khujand,Marketing,2,Part-time,1,73,9.0,1,7.2,5.3,71,Marketing,2700,0
+CABS197,Uzbekistan,Bukhara,Finance,2,Full-time,0,71,10.8,1,7.4,5.5,74,Consulting,6100,0
+CABS198,Uzbekistan,Samarkand,Management,1,Full-time,0,74,10.8,0,6.1,4.6,67,Operations,5350,0
+CABS199,Uzbekistan,Samarkand,Finance,4,Full-time,0,88,10.6,1,5.2,6.4,80,Data Analytics,6550,0
+CABS200,Tajikistan,Khujand,Entrepreneurship,1,Full-time,0,94,10.1,0,4.5,7.2,70,Operations,5600,0
+CABS201,Tajikistan,Kulob,Marketing,4,Full-time,0,59,7.1,1,6.5,3.5,61,Consulting,5350,0
+CABS202,Kyrgyzstan,Osh,Business Analytics,4,Full-time,0,80,10.5,1,7.0,5.7,76,Consulting,7000,0
+CABS203,Kazakhstan,Shymkent,Entrepreneurship,1,Full-time,0,78,10.0,0,7.2,3.0,67,Operations,5650,0
+CABS204,Turkmenistan,Turkmenabat,Finance,2,Full-time,0,84,10.1,1,4.9,5.6,76,Banking,6350,0
+CABS205,Kyrgyzstan,Bishkek,Management,2,Full-time,0,86,7.7,0,5.5,7.4,79,Banking,6200,0
+CABS206,Turkmenistan,Ashgabat,Marketing,1,Full-time,0,72,9.7,0,5.3,9.0,73,Marketing,5650,0
+CABS207,Uzbekistan,Tashkent,Management,4,Full-time,0,78,6.5,1,5.7,6.7,70,Operations,5600,0
+CABS208,Kazakhstan,Astana,Entrepreneurship,3,Full-time,0,71,4.1,0,10.0,7.3,68,Entrepreneurship,4950,0
+CABS209,Uzbekistan,Bukhara,Entrepreneurship,3,Full-time,0,92,9.1,0,7.1,3.9,72,Marketing,5000,0
+CABS210,Kazakhstan,Astana,Entrepreneurship,2,Full-time,0,83,10.0,0,6.5,6.5,81,Operations,4850,0
+CABS211,Tajikistan,Dushanbe,Management,2,Part-time,0,77,16.8,1,5.4,5.7,84,Operations,4300,0
+CABS212,Kazakhstan,Shymkent,Business Analytics,3,Full-time,1,68,13.6,1,7.3,7.3,69,Data Analytics,4300,0
+CABS213,Turkmenistan,Turkmenabat,Management,2,Part-time,1,79,10.9,0,7.6,7.2,82,Banking,2650,0
+CABS214,Tajikistan,Kulob,Management,4,Full-time,0,97,9.6,1,7.0,6.4,82,Consulting,6000,0
+CABS215,Kyrgyzstan,Bishkek,Business Analytics,1,Full-time,0,87,10.5,0,6.3,5.5,76,Data Analytics,6550,0
+CABS216,Turkmenistan,Turkmenabat,Marketing,1,Full-time,0,76,11.6,0,6.6,7.3,65,Operations,5300,0
+CABS217,Kazakhstan,Almaty,Marketing,2,Full-time,0,62,11.0,0,6.8,6.1,62,Consulting,5950,0
+CABS218,Uzbekistan,Bukhara,Business Analytics,4,Part-time,1,70,16.9,1,3.9,7.4,76,Banking,3550,0
+CABS219,Uzbekistan,Tashkent,Finance,3,Full-time,1,78,14.7,0,7.5,7.8,69,Data Analytics,4150,0
+CABS220,Uzbekistan,Samarkand,Finance,2,Full-time,0,80,9.1,0,6.7,7.9,73,Consulting,7000,0
+CABS221,Turkmenistan,Mary,Finance,2,Full-time,0,63,11.2,0,5.8,9.5,72,Consulting,6850,0
+CABS222,Kazakhstan,Shymkent,Business Analytics,1,Full-time,0,90,9.9,0,6.0,8.3,74,Operations,6650,0
+CABS223,Uzbekistan,Tashkent,Finance,4,Part-time,1,77,,1,6.7,8.4,79,Entrepreneurship,2750,0
+CABS224,Kazakhstan,Astana,Management,3,Full-time,0,74,7.6,0,5.5,5.7,64,Entrepreneurship,5800,0
+CABS225,Uzbekistan,Tashkent,Business Analytics,3,Part-time,1,79,7.8,1,6.3,7.6,68,Banking,3050,0
+CABS226,Turkmenistan,Mary,Entrepreneurship,3,Full-time,1,90,5.7,0,7.5,7.3,77,Consulting,3450,0
+CABS227,Kazakhstan,Almaty,Management,1,Full-time,0,98,7.3,0,7.1,5.7,83,Operations,5850,0
+CABS228,Kyrgyzstan,Jalal-Abad,Entrepreneurship,4,Full-time,0,81,8.3,1,5.6,6.7,81,Consulting,5700,0
+CABS229,Turkmenistan,Turkmenabat,Marketing,1,Full-time,0,79,10.8,0,7.6,8.2,66,Consulting,5100,0
+CABS230,Kazakhstan,Shymkent,Marketing,3,Full-time,0,73,12.5,0,5.3,3.0,65,Marketing,5800,0
+CABS231,Kyrgyzstan,Jalal-Abad,Marketing,4,Full-time,0,79,4.9,1,4.7,6.6,70,Consulting,5750,0
+CABS232,Turkmenistan,Turkmenabat,Business Analytics,2,Full-time,0,94,14.5,0,5.7,7.5,82,Banking,6800,0
+CABS233,Turkmenistan,Ashgabat,Finance,1,Full-time,1,77,14.0,0,7.1,4.7,81,Banking,3950,0
+CABS234,Uzbekistan,Tashkent,Business Analytics,1,Full-time,0,74,10.8,0,6.6,7.2,70,Banking,6200,0
+CABS235,Turkmenistan,Turkmenabat,Business Analytics,4,Full-time,0,82,8.9,1,7.4,9.6,77,Data Analytics,7100,0
+CABS236,Kazakhstan,Shymkent,Management,1,Full-time,0,65,9.7,0,9.5,4.2,72,Entrepreneurship,5900,0
+CABS237,Kazakhstan,Shymkent,Business Analytics,1,Part-time,1,90,12.7,0,5.7,9.0,86,Banking,2950,0
+CABS238,Turkmenistan,Ashgabat,Entrepreneurship,2,Full-time,0,71,14.4,1,9.1,7.3,71,Marketing,5300,0
+CABS239,Uzbekistan,Tashkent,Marketing,4,Full-time,0,72,5.8,1,4.1,6.1,66,Marketing,5500,0
+CABS240,Uzbekistan,Tashkent,Finance,1,Full-time,1,86,12.2,0,5.5,3.9,74,Data Analytics,3900,0
+CABS241,Kyrgyzstan,Jalal-Abad,Management,1,Full-time,0,71,7.0,0,6.2,4.0,58,Entrepreneurship,5400,0
+CABS242,Kazakhstan,Almaty,Marketing,4,Part-time,0,75,10.2,1,7.4,6.5,66,Entrepreneurship,4150,0
+CABS243,Tajikistan,Khujand,Business Analytics,1,Part-time,1,69,13.2,1,7.5,8.8,82,Data Analytics,3100,0
+CABS244,Tajikistan,Dushanbe,Marketing,1,Part-time,0,66,9.3,0,6.9,5.1,60,Entrepreneurship,4450,0
+CABS245,Kyrgyzstan,Jalal-Abad,Business Analytics,1,Full-time,0,83,10.4,0,5.6,8.9,78,Consulting,6750,0
+CABS246,Uzbekistan,Bukhara,Marketing,2,Part-time,0,76,5.8,0,7.2,6.1,70,Entrepreneurship,4300,0
+CABS247,Kyrgyzstan,Bishkek,Finance,4,Full-time,1,88,8.6,0,6.4,6.1,74,Consulting,4050,0
+CABS248,Tajikistan,Khujand,Finance,3,Full-time,0,88,9.1,1,6.1,7.5,75,Consulting,6750,0
+CABS249,Kyrgyzstan,Jalal-Abad,Business Analytics,1,Full-time,1,79,10.9,0,7.0,5.6,65,Consulting,4350,0
+CABS250,Kazakhstan,Astana,Business Analytics,2,Full-time,0,77,8.0,0,6.7,8.5,69,Data Analytics,6400,0
+CABS251,Uzbekistan,Tashkent,Business Analytics,4,Full-time,1,78,6.5,1,6.1,10.0,79,Banking,4500,1
+CABS252,Turkmenistan,Turkmenabat,Marketing,2,Full-time,0,79,8.7,0,3.1,5.4,60,Marketing,5800,1
+CABS253,Tajikistan,Khujand,Marketing,1,Full-time,0,71,11.4,0,7.2,5.2,63,Marketing,5400,1
+CABS254,Kyrgyzstan,Osh,Business Analytics,1,Full-time,0,82,6.4,0,6.2,6.4,75,Consulting,6000,1
+CABS255,Turkmenistan,Mary,Management,1,Full-time,0,78,8.2,0,8.8,6.3,71,Consulting,5550,1
+CABS256,Kazakhstan,Almaty,Management,2,Part-time,0,73,12.1,0,6.3,8.6,64,Consulting,4700,1
+CABS257,Uzbekistan,Tashkent,Business Analytics,2,Full-time,0,77,11.0,0,8.2,5.6,76,Banking,6900,1
+CABS258,Kazakhstan,Shymkent,Business Analytics,3,Full-time,0,81,10.6,1,6.2,6.5,71,Banking,6150,1
+CABS259,Tajikistan,Khujand,Marketing,3,Part-time,0,86,6.7,0,8.6,6.7,76,Marketing,4500,1
+CABS260,Tajikistan,Khujand,Business Analytics,3,Full-time,0,94,8.4,1,6.5,6.8,77,Consulting,6750,1
+CABS261,Turkmenistan,Turkmenabat,Finance,2,Full-time,0,78,8.5,1,8.0,5.4,71,Banking,5500,1
+CABS262,Kyrgyzstan,Osh,Marketing,4,Full-time,0,88,11.7,1,5.2,5.8,78,Entrepreneurship,5950,1
+CABS263,Uzbekistan,Tashkent,Finance,2,Part-time,1,82,14.3,1,5.1,6.3,75,Consulting,2500,1
+CABS264,Tajikistan,Khujand,Finance,1,Part-time,0,82,15.9,0,7.1,9.0,75,Banking,5300,1
+CABS265,Turkmenistan,Turkmenabat,Marketing,1,Part-time,1,90,14.1,0,4.6,7.5,80,Consulting,2400,1
+CABS266,Tajikistan,Kulob,Management,1,Full-time,0,83,10.0,0,6.8,6.5,76,Banking,6150,1
+CABS267,Turkmenistan,Turkmenabat,Marketing,2,Full-time,1,77,12.9,0,7.2,10.0,72,Consulting,3500,1
+CABS268,Tajikistan,Khujand,Business Analytics,1,Full-time,1,82,14.2,0,8.8,9.3,76,Consulting,3400,1
+CABS269,Uzbekistan,Bukhara,Finance,1,Full-time,0,69,11.4,0,5.9,7.7,72,Consulting,6050,1
+CABS270,Tajikistan,Kulob,Entrepreneurship,3,Full-time,1,80,14.5,1,5.0,8.0,77,Entrepreneurship,3200,1
+CABS271,Kazakhstan,Almaty,Management,2,Part-time,1,72,8.8,0,3.1,7.9,70,Consulting,2400,1
+CABS272,Turkmenistan,Mary,Finance,2,Part-time,0,91,7.5,0,6.6,6.3,67,Banking,5350,1
+CABS273,Uzbekistan,Samarkand,Marketing,2,Full-time,0,65,11.4,1,7.3,3.7,61,Consulting,5900,1
+CABS274,Kazakhstan,Almaty,Marketing,1,Part-time,1,90,9.7,0,8.4,8.1,79,Entrepreneurship,2400,1
+CABS275,Tajikistan,Khujand,Management,1,Full-time,1,94,10.7,0,4.5,9.2,87,Operations,3400,1
+CABS276,Tajikistan,Dushanbe,Finance,1,Part-time,0,88,8.5,0,7.0,8.1,72,Data Analytics,4600,1
+CABS277,Tajikistan,Khujand,Marketing,1,Full-time,0,75,7.8,0,5.3,7.3,73,Marketing,5450,1
+CABS278,Turkmenistan,Ashgabat,Marketing,2,Full-time,0,68,5.6,1,5.2,5.6,59,Operations,5750,1
+CABS279,Kyrgyzstan,Osh,Finance,2,Full-time,1,83,10.6,0,3.6,7.2,73,Consulting,3600,1
+CABS280,Uzbekistan,Samarkand,Business Analytics,3,Full-time,1,85,12.2,1,5.5,7.0,86,Banking,4400,1
+CABS281,Kyrgyzstan,Jalal-Abad,Marketing,3,Full-time,1,86,11.4,1,6.1,7.7,79,Operations,3600,1
+CABS282,Tajikistan,Khujand,Finance,1,Part-time,1,85,11.4,0,6.0,3.7,74,Banking,2900,1
+CABS283,Turkmenistan,Ashgabat,Marketing,4,Full-time,0,93,9.3,1,6.1,7.6,75,Operations,4600,1
+CABS284,Uzbekistan,Tashkent,Business Analytics,4,Part-time,1,83,11.0,1,4.2,9.3,85,Banking,2650,1
+CABS285,Kazakhstan,Almaty,Management,4,Part-time,0,83,9.3,1,7.1,3.8,77,Consulting,5300,1
+CABS286,Uzbekistan,Tashkent,Management,1,Full-time,0,75,9.9,0,6.6,6.4,66,Operations,5650,1
+CABS287,Uzbekistan,Bukhara,Business Analytics,2,Full-time,0,74,6.1,1,6.6,4.2,66,Consulting,5850,1
+CABS288,Kyrgyzstan,Osh,Business Analytics,3,Full-time,1,96,11.1,0,6.5,6.8,84,Data Analytics,4600,1
+CABS289,Kazakhstan,Almaty,Marketing,1,Part-time,0,73,12.5,0,5.5,6.5,65,Entrepreneurship,4500,1
+CABS290,Uzbekistan,Samarkand,Management,1,Full-time,0,71,8.9,0,6.2,5.2,66,Operations,6150,1
+CABS291,Uzbekistan,Tashkent,Management,1,Full-time,0,68,8.8,0,6.1,7.1,67,Operations,5900,1
+CABS292,Tajikistan,Dushanbe,Entrepreneurship,2,Full-time,1,86,9.6,0,7.4,8.0,83,Entrepreneurship,3300,1
+CABS293,Kazakhstan,Shymkent,Management,3,Part-time,1,84,16.5,1,8.4,8.0,89,Banking,2500,1
+CABS294,Tajikistan,Kulob,Management,2,Full-time,0,100,7.0,0,7.4,10.0,79,Banking,6050,1
+CABS295,Tajikistan,Kulob,Entrepreneurship,1,Full-time,0,74,8.0,0,7.1,8.3,68,Entrepreneurship,6250,1
+CABS296,Uzbekistan,Bukhara,Management,3,Part-time,0,67,11.0,1,7.1,3.4,68,Entrepreneurship,5000,1
+CABS297,Kazakhstan,Almaty,Marketing,3,Full-time,0,74,4.8,0,7.7,6.6,62,Consulting,5100,1
+CABS298,Kazakhstan,Shymkent,Finance,4,Full-time,0,79,9.2,1,6.5,8.5,75,Entrepreneurship,6450,1
+CABS299,Kyrgyzstan,Jalal-Abad,Business Analytics,4,Full-time,0,84,6.3,1,6.8,6.5,72,Consulting,6900,1
+CABS300,Kazakhstan,Almaty,Entrepreneurship,2,Part-time,1,78,13.2,0,7.9,7.7,74,Marketing,2450,1
+CABS301,Tajikistan,Dushanbe,Marketing,2,Full-time,0,79,8.5,0,7.8,5.8,64,Marketing,5500,1
+CABS302,Uzbekistan,Samarkand,Finance,4,Part-time,1,72,13.1,0,7.3,6.3,80,Entrepreneurship,3250,1
+CABS303,Uzbekistan,Tashkent,Finance,3,Part-time,0,86,5.7,1,7.9,7.3,72,Consulting,5500,1
+CABS304,Kyrgyzstan,Osh,Business Analytics,1,Full-time,0,74,8.0,0,5.9,8.7,77,Data Analytics,7200,1
+CABS305,Turkmenistan,Turkmenabat,Marketing,2,Full-time,1,82,14.0,0,7.4,7.5,76,Consulting,3050,1
+CABS306,Uzbekistan,Bukhara,Management,1,Full-time,1,82,10.8,0,8.2,5.8,78,Banking,3300,1
+CABS307,Uzbekistan,Bukhara,Marketing,2,Full-time,0,72,8.4,0,8.3,5.9,75,Marketing,5500,1
+CABS308,Uzbekistan,Tashkent,Finance,3,Full-time,0,75,10.1,1,5.5,7.1,66,Data Analytics,6150,1
+CABS309,Tajikistan,Dushanbe,Entrepreneurship,3,Part-time,0,66,4.7,1,7.0,4.8,54,Entrepreneurship,4050,1
+CABS310,Uzbekistan,Bukhara,Marketing,1,Full-time,0,75,7.1,0,6.4,6.4,71,Marketing,4700,1
+CABS311,Kazakhstan,Shymkent,Marketing,1,Full-time,0,71,9.6,0,6.9,7.7,64,Entrepreneurship,5500,1
+CABS312,Tajikistan,Khujand,Business Analytics,3,Full-time,0,73,9.4,1,5.9,6.0,69,Consulting,6650,1
+CABS313,Uzbekistan,Tashkent,Management,3,Full-time,0,81,6.9,1,7.9,6.2,68,Operations,5650,1
+CABS314,Kazakhstan,Almaty,Marketing,3,Full-time,1,89,13.0,1,7.5,6.7,81,Marketing,3950,1
+CABS315,Kazakhstan,Astana,Business Analytics,4,Full-time,1,93,15.2,1,5.3,4.1,79,Data Analytics,4200,1
+CABS316,Tajikistan,Khujand,Marketing,3,Full-time,0,66,11.1,0,7.4,9.1,67,Marketing,6050,1
+CABS317,Kyrgyzstan,Jalal-Abad,Marketing,1,Full-time,0,86,8.6,0,6.8,6.9,73,Consulting,5700,1
+CABS318,Uzbekistan,Bukhara,Marketing,2,Part-time,1,90,12.4,0,5.8,8.3,76,Entrepreneurship,2450,1
+CABS319,Kazakhstan,Shymkent,Finance,3,Full-time,0,73,8.4,1,6.2,6.1,65,Entrepreneurship,6400,1
+CABS320,Tajikistan,Kulob,Management,1,Full-time,0,73,15.2,1,8.9,7.4,73,Banking,6250,1
+CABS321,Turkmenistan,Turkmenabat,Business Analytics,1,Full-time,0,78,9.1,0,5.5,4.8,64,Consulting,6500,1
+CABS322,Kyrgyzstan,Osh,Business Analytics,4,Full-time,0,76,10.6,1,7.2,5.9,70,Data Analytics,6650,1
+CABS323,Turkmenistan,Turkmenabat,Finance,1,Full-time,0,78,6.4,0,5.5,7.2,69,Banking,6400,1
+CABS324,Tajikistan,Khujand,Marketing,1,Full-time,0,73,12.0,0,6.0,5.0,66,Marketing,5550,1
+CABS325,Kyrgyzstan,Bishkek,Finance,1,Full-time,0,77,11.3,0,6.9,7.8,71,Data Analytics,6450,1
+CABS326,Kazakhstan,Shymkent,Business Analytics,2,Part-time,0,74,12.0,0,8.0,6.1,71,Banking,6150,1
+CABS327,Kazakhstan,Almaty,Marketing,4,Part-time,0,80,8.7,1,8.6,3.3,65,Entrepreneurship,4400,1
+CABS328,Kazakhstan,Astana,Entrepreneurship,1,Full-time,0,66,9.3,0,6.6,6.0,68,Marketing,5600,1
+CABS329,Tajikistan,Dushanbe,Entrepreneurship,3,Full-time,1,81,11.9,0,7.4,7.8,84,Entrepreneurship,3600,1
+CABS330,Tajikistan,Khujand,Business Analytics,1,Full-time,1,87,11.7,0,7.4,8.4,80,Consulting,4550,1
+CABS331,Uzbekistan,Samarkand,Marketing,3,Full-time,0,74,9.7,0,7.4,4.6,68,Operations,5600,1
+CABS332,Kyrgyzstan,Osh,Marketing,1,Full-time,0,69,11.3,0,7.8,6.9,66,Marketing,4850,1
+CABS333,Kyrgyzstan,Bishkek,Marketing,1,Full-time,1,92,10.2,0,7.6,4.5,79,Marketing,3500,1
+CABS334,Uzbekistan,Bukhara,Finance,3,Part-time,1,75,10.3,0,6.2,7.1,80,Entrepreneurship,2400,1
+CABS335,Tajikistan,Dushanbe,Marketing,1,Full-time,0,74,5.3,0,6.7,6.7,67,Marketing,6100,1
+CABS336,Kyrgyzstan,Osh,Marketing,3,Full-time,1,78,12.0,1,7.7,6.9,68,Marketing,3350,1
+CABS337,Kazakhstan,Astana,Finance,3,Part-time,0,87,9.3,0,7.1,8.9,77,Data Analytics,5500,1
+CABS338,Kazakhstan,Shymkent,Marketing,2,Full-time,1,86,13.1,0,4.3,5.7,81,Consulting,3000,1
+CABS339,Uzbekistan,Tashkent,Entrepreneurship,1,Full-time,1,95,9.7,0,9.1,8.9,83,Entrepreneurship,2650,1
+CABS340,Turkmenistan,Turkmenabat,Finance,3,Full-time,0,76,5.5,1,7.8,3.0,69,Banking,6400,1
+CABS341,Turkmenistan,Turkmenabat,Management,1,Full-time,1,94,9.7,0,6.4,9.2,80,Consulting,3500,1
+CABS342,Uzbekistan,Tashkent,Business Analytics,4,Part-time,1,82,16.1,1,5.1,8.2,77,Banking,2900,1
+CABS343,Turkmenistan,Mary,Management,4,Full-time,1,81,15.0,1,8.1,7.6,82,Consulting,3500,1
+CABS344,Kazakhstan,Almaty,Finance,1,Part-time,1,88,14.6,0,4.8,4.0,72,Data Analytics,3800,1
+CABS345,Kazakhstan,Astana,Finance,3,Part-time,1,87,15.2,1,6.0,8.2,82,Data Analytics,3150,1
+CABS346,Kazakhstan,Astana,Business Analytics,3,Full-time,1,90,12.8,0,7.7,8.4,89,Data Analytics,4550,1
+CABS347,Turkmenistan,Ashgabat,Business Analytics,4,Full-time,1,84,9.9,1,5.8,5.0,69,Consulting,4450,1
+CABS348,Kazakhstan,Astana,Management,1,Full-time,1,82,12.3,0,5.5,8.0,74,Consulting,4000,1
+CABS349,Tajikistan,Kulob,Finance,1,Full-time,0,66,9.0,0,6.1,6.8,61,Banking,6250,1
+CABS350,Uzbekistan,Tashkent,Finance,4,Part-time,0,78,8.8,0,8.0,7.4,70,Consulting,4500,1
+CABS351,Kazakhstan,Almaty,Entrepreneurship,3,Part-time,0,91,6.7,1,7.0,7.0,73,Marketing,4300,1
+CABS352,Uzbekistan,Bukhara,Finance,4,Full-time,1,79,10.2,1,6.5,3.0,78,Banking,4250,1
+CABS353,Tajikistan,Khujand,Finance,4,Part-time,0,78,6.9,1,7.3,6.4,73,Banking,4850,1
+CABS354,Uzbekistan,Bukhara,Marketing,1,Full-time,0,68,5.2,0,5.6,5.8,63,Operations,5550,1
+CABS355,Uzbekistan,Tashkent,Entrepreneurship,1,Full-time,0,68,6.5,0,6.1,5.6,64,Entrepreneurship,5250,1
+CABS356,Kazakhstan,Astana,Business Analytics,3,Part-time,1,100,13.4,0,6.3,8.9,90,Data Analytics,3550,1
+CABS357,Uzbekistan,Tashkent,Business Analytics,1,Full-time,1,93,14.2,0,4.2,9.7,83,Banking,4450,1
+CABS358,Kyrgyzstan,Jalal-Abad,Management,1,Full-time,1,75,11.3,1,5.0,5.3,77,Entrepreneurship,3700,1
+CABS359,Turkmenistan,Turkmenabat,Business Analytics,1,Full-time,1,90,9.2,0,4.3,8.7,76,Consulting,4400,1
+CABS360,Tajikistan,Khujand,Marketing,3,Full-time,0,74,12.3,1,8.2,5.8,73,Marketing,5600,1
+CABS361,Kazakhstan,Shymkent,Management,1,Part-time,0,84,5.2,0,5.0,5.1,73,Banking,4750,1
+CABS362,Kazakhstan,Shymkent,Management,1,Full-time,1,85,13.3,0,5.2,9.7,83,Banking,3100,1
+CABS363,Kyrgyzstan,Osh,Business Analytics,4,Full-time,0,80,12.2,1,6.4,6.8,74,Data Analytics,5800,1
+CABS364,Kyrgyzstan,Bishkek,Marketing,4,Full-time,0,77,6.0,1,6.0,7.0,68,Marketing,5650,1
+CABS365,Kazakhstan,Shymkent,Management,2,Full-time,1,71,11.1,0,4.9,5.4,60,Banking,3600,1
+CABS366,Tajikistan,Dushanbe,Finance,4,Full-time,0,86,7.5,1,7.3,6.6,74,Banking,6700,1
+CABS367,Kazakhstan,Shymkent,Management,3,Full-time,1,88,14.6,0,4.7,7.9,82,Banking,4000,1
+CABS368,Kyrgyzstan,Osh,Business Analytics,4,Full-time,0,80,9.5,1,4.5,6.6,72,Data Analytics,7000,1
+CABS369,Tajikistan,Dushanbe,Finance,1,Full-time,1,98,13.0,0,4.3,4.7,85,Data Analytics,3650,1
+CABS370,Kyrgyzstan,Bishkek,Finance,4,Full-time,0,79,9.8,1,7.0,9.7,74,Banking,6200,1
+CABS371,Kazakhstan,Almaty,Finance,1,Full-time,0,80,10.9,0,7.0,4.6,66,Banking,6450,1
+CABS372,Turkmenistan,Turkmenabat,Business Analytics,1,Part-time,0,67,9.4,1,6.7,6.6,67,Banking,6250,1
+CABS373,Kazakhstan,Astana,Entrepreneurship,1,Full-time,0,78,4.4,0,8.2,10.0,70,Marketing,5950,1
+CABS374,Turkmenistan,Mary,Finance,1,Full-time,0,82,8.9,0,6.1,5.4,71,Entrepreneurship,6650,1
+CABS375,Turkmenistan,Turkmenabat,Management,2,Full-time,0,81,6.2,1,6.5,5.0,70,Consulting,5700,1
+CABS376,Uzbekistan,Tashkent,Finance,3,Full-time,0,70,8.8,1,5.7,7.3,72,Data Analytics,6000,1
+CABS377,Kyrgyzstan,Bishkek,Finance,3,Full-time,1,89,13.4,0,7.4,10.0,80,Data Analytics,4250,1
+CABS378,Turkmenistan,Ashgabat,Business Analytics,1,Full-time,0,77,9.1,0,9.6,4.9,71,Consulting,6150,1
+CABS379,Uzbekistan,Bukhara,Management,4,Full-time,0,90,11.8,1,6.6,7.0,83,Banking,5750,1
+CABS380,Turkmenistan,Turkmenabat,Management,1,Full-time,0,90,11.3,0,3.5,7.2,69,Consulting,5750,1
+CABS381,Turkmenistan,Turkmenabat,Management,3,Full-time,0,63,11.0,1,7.8,7.3,68,Consulting,6350,1
+CABS382,Kyrgyzstan,Osh,Finance,4,Full-time,0,94,8.7,0,6.3,7.9,74,Consulting,6200,1
+CABS383,Tajikistan,Khujand,Business Analytics,4,Full-time,0,91,10.6,1,6.1,6.1,76,Consulting,5700,1
+CABS384,Uzbekistan,Bukhara,Management,4,Part-time,1,81,15.7,1,6.3,6.2,76,Entrepreneurship,2550,1
+CABS385,Kyrgyzstan,Bishkek,Business Analytics,1,Full-time,1,90,9.4,0,5.3,5.0,77,Consulting,3950,1
+CABS386,Tajikistan,Khujand,Marketing,1,Part-time,0,75,12.9,0,7.6,5.4,77,Marketing,4550,1
+CABS387,Turkmenistan,Turkmenabat,Entrepreneurship,1,Full-time,0,73,9.4,0,6.6,8.6,65,Entrepreneurship,5450,1
+CABS388,Kazakhstan,Almaty,Marketing,3,Full-time,1,87,11.1,1,5.6,6.0,72,Consulting,3200,1
+CABS389,Uzbekistan,Samarkand,Marketing,3,Full-time,0,75,7.6,1,4.8,6.5,61,Operations,5900,1
+CABS390,Turkmenistan,Turkmenabat,Finance,1,Full-time,0,70,10.2,0,4.6,5.2,73,Entrepreneurship,5800,1
+CABS391,Kyrgyzstan,Jalal-Abad,Management,3,Full-time,1,84,13.1,0,6.9,7.7,78,Entrepreneurship,3300,1
+CABS392,Turkmenistan,Turkmenabat,Finance,4,Full-time,0,62,13.3,0,4.8,7.7,66,Entrepreneurship,6550,1
+CABS393,Uzbekistan,Bukhara,Management,1,Part-time,0,87,12.4,0,5.9,7.1,75,Entrepreneurship,4500,1
+CABS394,Tajikistan,Dushanbe,Management,4,Part-time,1,83,12.2,1,6.4,8.3,76,Operations,2400,1
+CABS395,Uzbekistan,Tashkent,Business Analytics,2,Full-time,0,79,10.9,0,7.2,7.6,73,Banking,6750,1
+CABS396,Turkmenistan,Turkmenabat,Business Analytics,2,Full-time,0,85,2.5,1,5.5,6.0,79,Consulting,6900,1
+CABS397,Turkmenistan,Ashgabat,Business Analytics,3,Full-time,0,82,9.4,1,9.3,8.0,81,Consulting,6500,1
+CABS398,Turkmenistan,Ashgabat,Marketing,4,Full-time,1,85,10.8,0,5.4,10.0,75,Operations,2650,1
+CABS399,Tajikistan,Dushanbe,Finance,2,Part-time,0,90,13.6,0,7.3,9.8,83,Data Analytics,5400,1
+CABS400,Kazakhstan,Shymkent,Management,2,Full-time,0,67,9.7,0,6.5,4.7,62,Entrepreneurship,5250,1
+CABS401,Kazakhstan,Shymkent,Management,2,Full-time,0,72,11.9,0,5.9,5.7,62,Banking,5900,1
+CABS402,Kyrgyzstan,Bishkek,Marketing,1,Full-time,0,83,7.4,0,7.2,5.8,73,Operations,5350,1
+CABS403,Turkmenistan,Ashgabat,Business Analytics,1,Full-time,0,87,11.9,0,6.1,6.3,81,Consulting,6100,1
+CABS404,Tajikistan,Dushanbe,Finance,4,Full-time,0,84,8.7,1,5.9,5.6,76,Banking,6150,1
+CABS405,Kazakhstan,Almaty,Finance,1,Part-time,1,77,15.8,0,8.7,6.9,77,Data Analytics,2800,1
+CABS406,Turkmenistan,Ashgabat,Entrepreneurship,1,Full-time,0,65,6.2,1,4.5,7.8,63,Marketing,5250,1
+CABS407,Tajikistan,Kulob,Entrepreneurship,3,Full-time,1,79,10.8,1,6.1,6.0,78,Entrepreneurship,3350,1
+CABS408,Tajikistan,Khujand,Finance,4,Part-time,0,82,6.0,1,7.0,6.5,72,Banking,5050,1
+CABS409,Kyrgyzstan,Bishkek,Marketing,2,Full-time,0,93,8.9,0,5.0,8.5,74,Operations,5950,1
+CABS410,Uzbekistan,Bukhara,Finance,1,Full-time,1,84,13.3,0,6.5,6.5,73,Banking,4100,1
+CABS411,Kyrgyzstan,Bishkek,Marketing,4,Full-time,0,66,11.9,1,7.5,6.3,67,Operations,5400,1
+CABS412,Tajikistan,Dushanbe,Marketing,1,Full-time,1,88,13.7,0,6.2,4.9,82,Marketing,3000,1
+CABS413,Kyrgyzstan,Bishkek,Marketing,4,Full-time,0,83,6.8,0,4.6,6.3,63,Operations,5100,1
+CABS414,Turkmenistan,Turkmenabat,Marketing,1,Full-time,1,79,10.4,0,7.0,8.3,78,Consulting,3400,1
+CABS415,Tajikistan,Kulob,Entrepreneurship,2,Full-time,0,82,6.2,0,5.6,6.2,70,Entrepreneurship,5350,1
+CABS416,Uzbekistan,Bukhara,Marketing,2,Full-time,1,80,10.4,0,5.6,6.9,77,Marketing,2500,1
+CABS417,Uzbekistan,Samarkand,Management,3,Full-time,0,82,9.1,0,7.4,6.8,76,Consulting,5650,1
+CABS418,Uzbekistan,Samarkand,Marketing,3,Full-time,0,72,7.6,1,5.0,5.5,62,Operations,5300,1
+CABS419,Uzbekistan,Samarkand,Business Analytics,1,Full-time,0,66,10.7,0,7.4,6.2,61,Banking,7050,1
+CABS420,Turkmenistan,Turkmenabat,Marketing,3,Full-time,0,78,10.8,0,6.5,4.1,65,Operations,5050,1
+CABS421,Tajikistan,Kulob,Entrepreneurship,1,Full-time,0,80,5.8,0,8.2,10.0,75,Entrepreneurship,5000,1
+CABS422,Tajikistan,Kulob,Management,4,Full-time,0,71,9.3,1,8.1,6.5,66,Banking,6200,1
+CABS423,Tajikistan,Khujand,Finance,1,Full-time,1,67,11.9,0,6.7,5.7,68,Consulting,4450,1
+CABS424,Kazakhstan,Shymkent,Marketing,1,Full-time,0,78,3.6,0,6.5,5.4,57,Consulting,5350,1
+CABS425,Tajikistan,Dushanbe,Marketing,3,Full-time,1,81,14.5,1,6.8,9.0,87,Entrepreneurship,3100,1
+CABS426,Uzbekistan,Bukhara,Finance,1,Full-time,0,82,10.1,0,5.7,9.5,78,Consulting,6500,1
+CABS427,Turkmenistan,Turkmenabat,Business Analytics,1,Full-time,1,90,8.5,0,4.9,8.2,83,Consulting,3400,1
+CABS428,Uzbekistan,Tashkent,Marketing,1,Full-time,0,71,13.8,0,7.7,7.7,74,Marketing,5000,1
+CABS429,Uzbekistan,Bukhara,Management,1,Part-time,0,86,8.6,0,5.3,9.3,77,Entrepreneurship,4600,1
+CABS430,Tajikistan,Dushanbe,Business Analytics,2,Full-time,0,72,10.1,0,7.1,10.0,71,Data Analytics,7000,1
+CABS431,Uzbekistan,Bukhara,Finance,1,Part-time,0,68,17.2,0,7.9,7.2,72,Entrepreneurship,5050,1
+CABS432,Uzbekistan,Samarkand,Marketing,1,Full-time,0,71,11.3,0,6.1,5.9,65,Consulting,5650,1
+CABS433,Kazakhstan,Almaty,Business Analytics,2,Full-time,0,63,10.4,0,8.4,6.4,77,Data Analytics,6900,1
+CABS434,Kyrgyzstan,Osh,Business Analytics,3,Full-time,0,68,11.7,1,6.5,7.4,72,Data Analytics,7200,1
+CABS435,Uzbekistan,Samarkand,Business Analytics,2,Full-time,0,91,7.9,0,6.3,5.0,72,Banking,6300,1
+CABS436,Turkmenistan,Turkmenabat,Marketing,3,Full-time,0,91,8.8,0,8.7,5.7,75,Marketing,5600,1
+CABS437,Tajikistan,Dushanbe,Management,1,Part-time,1,70,9.2,0,8.6,5.9,67,Operations,3000,1
+CABS438,Kazakhstan,Astana,Finance,2,Full-time,1,82,11.4,0,6.8,5.6,82,Entrepreneurship,3500,1
+CABS439,Uzbekistan,Samarkand,Business Analytics,4,Full-time,1,79,11.2,0,6.1,5.6,73,Banking,4550,1
+CABS440,Kazakhstan,Shymkent,Management,1,Part-time,0,87,6.3,0,6.1,6.0,73,Banking,4350,1
+CABS441,Uzbekistan,Samarkand,Business Analytics,1,Full-time,0,63,8.6,0,3.8,5.2,67,Banking,6550,1
+CABS442,Kazakhstan,Astana,Finance,1,Full-time,0,80,11.2,0,6.1,5.8,73,Entrepreneurship,6200,1
+CABS443,Kazakhstan,Shymkent,Management,2,Full-time,0,82,11.7,1,6.7,3.1,72,Banking,5500,1
+CABS444,Tajikistan,Dushanbe,Finance,3,Full-time,1,83,14.8,0,6.4,4.7,78,Banking,3650,1
+CABS445,Turkmenistan,Turkmenabat,Entrepreneurship,2,Full-time,0,84,6.3,0,6.7,6.7,70,Entrepreneurship,5550,1
+CABS446,Turkmenistan,Ashgabat,Entrepreneurship,4,Full-time,0,74,12.9,1,4.6,5.7,68,Marketing,5800,1
+CABS447,Uzbekistan,Bukhara,Marketing,3,Part-time,1,100,11.5,1,7.8,5.6,81,Entrepreneurship,2400,1
+CABS448,Uzbekistan,Tashkent,Finance,4,Part-time,0,74,10.3,1,6.9,7.3,76,Consulting,5200,1
+CABS449,Uzbekistan,Samarkand,Marketing,1,Full-time,1,86,9.8,0,6.2,6.1,75,Operations,3500,1
+CABS450,Turkmenistan,Ashgabat,Finance,3,Full-time,1,77,12.1,1,5.5,9.0,74,Banking,3650,1
+CABS451,Kazakhstan,Shymkent,Management,3,Full-time,1,81,8.9,1,9.3,6.8,75,Banking,3750,1
+CABS452,Tajikistan,Kulob,Finance,2,Full-time,0,80,10.0,1,8.6,5.5,76,Banking,6550,1
+CABS453,Kyrgyzstan,Bishkek,Business Analytics,2,Full-time,0,71,10.5,1,7.9,6.2,73,Banking,7200,1
+CABS454,Uzbekistan,Samarkand,Marketing,3,Full-time,0,67,6.2,1,8.5,5.5,65,Consulting,5500,1
+CABS455,Kazakhstan,Shymkent,Management,4,Part-time,0,71,8.4,1,6.2,8.9,68,Banking,4550,1
+CABS456,Uzbekistan,Tashkent,Business Analytics,4,Full-time,0,75,7.7,1,6.3,6.3,71,Operations,6750,1
+CABS457,Uzbekistan,Samarkand,Management,1,Full-time,0,66,6.4,1,6.3,10.0,65,Operations,6100,1
+CABS458,Kyrgyzstan,Bishkek,Marketing,3,Full-time,0,80,13.9,1,5.2,6.1,71,Operations,5450,1
+CABS459,Turkmenistan,Turkmenabat,Marketing,4,Full-time,0,87,7.8,1,7.0,7.9,77,Consulting,5500,1
+CABS460,Uzbekistan,Samarkand,Marketing,2,Full-time,0,66,11.2,1,8.8,6.3,70,Operations,5800,1
+CABS461,Kazakhstan,Astana,Business Analytics,4,Full-time,0,63,8.2,1,6.0,6.8,61,Data Analytics,6250,1
+CABS462,Turkmenistan,Ashgabat,Management,1,Full-time,0,89,5.3,0,6.6,7.0,69,Banking,5650,1
+CABS463,Kazakhstan,Astana,Management,3,Full-time,0,82,10.5,1,6.4,5.5,73,Consulting,5850,1
+CABS464,Tajikistan,Dushanbe,Entrepreneurship,3,Full-time,1,88,15.0,1,6.7,5.4,88,Entrepreneurship,3500,1
+CABS465,Tajikistan,Kulob,Finance,2,Full-time,0,73,9.4,0,7.1,5.9,60,Banking,6100,1
+CABS466,Uzbekistan,Samarkand,Business Analytics,1,Full-time,0,60,14.3,1,5.5,4.6,67,Banking,5900,1
+CABS467,Kazakhstan,Astana,Business Analytics,3,Full-time,1,79,11.1,1,6.8,4.8,70,Data Analytics,3550,1
+CABS468,Tajikistan,Khujand,Finance,3,Part-time,0,85,2.7,0,5.6,4.9,64,Banking,4750,1
+CABS469,Kazakhstan,Astana,Finance,3,Full-time,0,78,9.7,1,6.1,6.8,70,Entrepreneurship,5850,1
+CABS470,Uzbekistan,Bukhara,Marketing,1,Full-time,1,91,8.3,0,8.2,10.0,78,Marketing,3250,1
+CABS471,Turkmenistan,Turkmenabat,Marketing,1,Full-time,0,67,9.2,0,5.5,7.8,63,Operations,5250,1
+CABS472,Uzbekistan,Bukhara,Management,4,Part-time,0,70,7.7,1,7.0,5.6,66,Entrepreneurship,4450,1
+CABS473,Tajikistan,Khujand,Marketing,3,Part-time,1,78,12.6,1,4.6,4.5,71,Marketing,2400,1
+CABS474,Kyrgyzstan,Bishkek,Marketing,3,Full-time,0,86,11.2,0,5.8,8.7,69,Operations,5500,1
+CABS475,Uzbekistan,Tashkent,Finance,1,Part-time,0,79,10.3,0,7.2,10.0,77,Consulting,5650,1
+CABS476,Uzbekistan,Bukhara,Management,1,Part-time,0,69,11.4,0,8.2,6.3,72,Entrepreneurship,4900,1
+CABS477,Uzbekistan,Tashkent,Business Analytics,4,Full-time,0,66,10.1,1,4.1,5.8,69,Operations,6500,1
+CABS478,Tajikistan,Kulob,Finance,4,Full-time,0,66,10.6,1,6.8,7.5,61,Banking,6150,1
+CABS479,Turkmenistan,Turkmenabat,Marketing,1,Full-time,1,90,14.9,0,7.6,9.8,85,Marketing,3150,1
+CABS480,Kazakhstan,Shymkent,Marketing,1,Full-time,0,74,9.6,0,4.9,6.9,70,Entrepreneurship,5750,1
+CABS481,Turkmenistan,Turkmenabat,Entrepreneurship,1,Full-time,0,79,2.8,0,4.6,6.1,61,Entrepreneurship,5650,1
+CABS482,Kazakhstan,Almaty,Marketing,2,Full-time,1,80,12.0,0,7.6,6.2,75,Operations,3000,1
+CABS483,Uzbekistan,Bukhara,Marketing,2,Part-time,0,75,6.6,0,7.3,7.8,66,Entrepreneurship,4500,1
+CABS484,Uzbekistan,Bukhara,Marketing,2,Full-time,1,83,10.0,1,5.8,6.6,83,Marketing,2650,1
+CABS485,Tajikistan,Khujand,Finance,2,Full-time,0,74,6.6,0,8.0,6.7,75,Consulting,6350,1
+CABS486,Kazakhstan,Astana,Finance,1,Part-time,0,89,12.5,0,5.9,8.9,72,Data Analytics,5450,1
+CABS487,Kazakhstan,Astana,Business Analytics,1,Part-time,0,69,9.6,0,6.3,9.8,80,Data Analytics,5300,1
+CABS488,Kazakhstan,Almaty,Management,1,Part-time,1,92,16.6,1,6.3,7.0,82,Consulting,3000,1
+CABS489,Kazakhstan,Astana,Business Analytics,2,Full-time,0,79,3.3,1,6.6,8.7,74,Data Analytics,6200,1
+CABS490,Kazakhstan,Astana,Finance,1,Full-time,1,92,11.6,0,3.4,8.0,85,Entrepreneurship,4050,1
+CABS491,Turkmenistan,Turkmenabat,Entrepreneurship,2,Full-time,1,89,10.4,1,4.9,8.0,76,Entrepreneurship,3150,1
+CABS492,Kyrgyzstan,Osh,Marketing,1,Full-time,1,82,8.6,0,6.6,7.9,77,Marketing,3250,1
+CABS493,Uzbekistan,Tashkent,Business Analytics,3,Part-time,0,64,8.5,1,6.6,5.8,65,Banking,5350,1
+CABS494,Tajikistan,Dushanbe,Marketing,2,Full-time,1,86,12.9,1,6.8,7.7,82,Entrepreneurship,3350,1
+CABS495,Turkmenistan,Turkmenabat,Entrepreneurship,1,Full-time,0,75,7.1,0,5.4,7.6,69,Entrepreneurship,5750,1
+CABS496,Kazakhstan,Astana,Finance,2,Part-time,0,89,7.7,1,7.2,6.3,79,Data Analytics,5650,1
+CABS497,Kyrgyzstan,Jalal-Abad,Entrepreneurship,2,Part-time,1,78,10.7,0,6.9,8.0,76,Entrepreneurship,2400,1
+CABS498,Uzbekistan,Tashkent,Management,2,Full-time,1,77,9.0,0,3.5,6.3,72,Consulting,3750,1
+CABS499,Uzbekistan,Samarkand,Marketing,3,Full-time,1,72,10.5,0,4.5,4.5,73,Consulting,3050,1
+CABS500,Uzbekistan,Bukhara,Finance,1,Full-time,0,78,10.8,1,6.7,8.1,75,Consulting,6550,1
+CABS501,Turkmenistan,Mary,Management,1,Full-time,0,87,7.8,0,5.4,8.0,77,Consulting,5550,1
+CABS502,Turkmenistan,Ashgabat,Marketing,2,Full-time,1,77,11.9,0,8.0,5.5,71,Operations,3650,1
+CABS503,Kyrgyzstan,Jalal-Abad,Business Analytics,4,Full-time,0,88,10.2,1,4.9,7.1,72,Consulting,7200,1
+CABS504,Kyrgyzstan,Jalal-Abad,Management,4,Full-time,1,90,13.5,1,7.0,7.3,81,Entrepreneurship,3450,1
+CABS505,Kyrgyzstan,Jalal-Abad,Management,1,Full-time,0,75,9.8,0,9.0,6.2,68,Entrepreneurship,5100,1
+CABS506,Kazakhstan,Almaty,Management,2,Part-time,0,78,3.6,1,6.5,6.4,70,Consulting,4500,1
+CABS507,Kyrgyzstan,Bishkek,Business Analytics,4,Full-time,0,73,6.9,0,7.9,9.7,74,Consulting,6900,1
+CABS508,Kazakhstan,Almaty,Business Analytics,1,Full-time,0,76,11.2,0,7.2,4.7,70,Data Analytics,6700,1
+CABS509,Turkmenistan,Turkmenabat,Management,1,Full-time,0,94,11.9,0,6.0,10.0,87,Consulting,5900,1
+CABS510,Kazakhstan,Shymkent,Finance,4,Full-time,1,79,8.9,0,7.1,6.8,79,Entrepreneurship,4300,1
+CABS511,Tajikistan,Dushanbe,Marketing,1,Part-time,1,84,11.2,0,6.7,7.0,78,Entrepreneurship,2400,1
+CABS512,Kazakhstan,Astana,Business Analytics,3,Full-time,1,77,9.7,0,5.3,7.2,71,Data Analytics,4600,1
+CABS513,Uzbekistan,Samarkand,Business Analytics,4,Full-time,0,80,10.2,1,5.4,4.8,77,Banking,6800,1
+CABS514,Tajikistan,Dushanbe,Entrepreneurship,1,Part-time,0,80,14.9,0,6.1,5.5,74,Entrepreneurship,4850,1
+CABS515,Kazakhstan,Almaty,Entrepreneurship,2,Part-time,0,75,6.6,0,4.1,7.9,68,Marketing,4500,1
+CABS516,Tajikistan,Khujand,Management,1,Full-time,0,86,6.7,0,7.1,9.1,73,Operations,6100,1
+CABS517,Kazakhstan,Almaty,Business Analytics,3,Part-time,1,82,11.4,1,9.5,6.2,76,Banking,2950,1
+CABS518,Uzbekistan,Tashkent,Entrepreneurship,3,Full-time,0,66,10.4,1,6.6,5.4,60,Consulting,5300,1
+CABS519,Turkmenistan,Turkmenabat,Finance,2,Full-time,1,86,10.2,1,7.0,8.4,82,Banking,4550,1
+CABS520,Turkmenistan,Mary,Business Analytics,4,Full-time,1,66,11.5,1,5.5,7.8,70,Operations,4250,1
+CABS521,Tajikistan,Kulob,Finance,4,Full-time,0,79,5.3,1,8.4,7.2,81,Banking,6550,1
+CABS522,Kyrgyzstan,Osh,Business Analytics,3,Full-time,0,85,7.3,1,8.3,6.2,69,Data Analytics,6550,1
+CABS523,Kazakhstan,Astana,Management,1,Full-time,0,84,10.4,0,7.9,7.2,70,Consulting,5600,1
+CABS524,Turkmenistan,Turkmenabat,Business Analytics,2,Full-time,1,85,10.6,0,7.2,8.0,82,Consulting,4200,1
+CABS525,Turkmenistan,Turkmenabat,Marketing,2,Full-time,0,83,10.9,0,5.8,5.2,76,Marketing,6100,1
+CABS526,Uzbekistan,Tashkent,Entrepreneurship,2,Full-time,1,74,11.3,0,9.9,5.1,74,Consulting,3350,1
+CABS527,Kazakhstan,Almaty,Marketing,1,Full-time,0,79,10.1,0,7.5,6.5,72,Marketing,5050,1
+CABS528,Tajikistan,Kulob,Finance,1,Full-time,0,88,11.3,0,7.6,7.6,69,Banking,6250,1
+CABS529,Uzbekistan,Bukhara,Management,1,Part-time,1,80,13.0,0,4.7,6.4,74,Entrepreneurship,2950,1
+CABS530,Uzbekistan,Samarkand,Finance,2,Full-time,1,76,11.9,1,6.4,7.2,72,Consulting,3900,1
+CABS531,Turkmenistan,Turkmenabat,Entrepreneurship,1,Full-time,1,77,13.3,0,6.1,5.3,68,Entrepreneurship,2550,1
+CABS532,Uzbekistan,Bukhara,Business Analytics,2,Full-time,0,77,7.2,0,6.1,8.8,71,Consulting,7150,1
+CABS533,Kazakhstan,Shymkent,Finance,1,Part-time,0,80,8.1,0,8.1,6.8,62,Entrepreneurship,5400,1
+CABS534,Uzbekistan,Bukhara,Marketing,2,Full-time,0,88,8.5,0,9.1,5.4,67,Marketing,5600,1
+CABS535,Turkmenistan,Mary,Finance,3,Part-time,0,75,6.0,0,5.9,6.7,64,Banking,5050,1
+CABS536,Uzbekistan,Samarkand,Finance,1,Full-time,0,84,9.2,1,8.7,9.2,73,Consulting,6650,1
+CABS537,Uzbekistan,Tashkent,Finance,1,Part-time,1,78,10.4,1,6.9,5.3,76,Consulting,2700,1
+CABS538,Turkmenistan,Turkmenabat,Business Analytics,4,Full-time,0,70,12.2,0,8.0,7.5,72,Consulting,6900,1
+CABS539,Kyrgyzstan,Osh,Finance,2,Full-time,1,88,12.9,0,7.6,5.0,83,Entrepreneurship,4150,1
+CABS540,Tajikistan,Dushanbe,Finance,2,Full-time,0,90,9.1,1,5.9,7.4,79,Entrepreneurship,6400,1
+CABS541,Turkmenistan,Mary,Finance,4,Full-time,0,74,8.4,0,4.9,5.9,71,Entrepreneurship,6350,1
+CABS542,Turkmenistan,Ashgabat,Marketing,1,Full-time,0,87,8.9,0,5.3,4.6,70,Marketing,5550,1
+CABS543,Tajikistan,Kulob,Entrepreneurship,2,Full-time,0,90,9.4,0,6.2,4.4,74,Entrepreneurship,5800,1
+CABS544,Kazakhstan,Almaty,Business Analytics,4,Part-time,1,78,9.5,1,10.0,7.3,79,Banking,2800,1
+CABS545,Uzbekistan,Tashkent,Finance,2,Part-time,0,76,9.8,0,6.1,7.0,70,Consulting,4650,1
+CABS546,Turkmenistan,Turkmenabat,Business Analytics,2,Full-time,0,80,9.1,1,7.3,6.5,71,Consulting,6700,1
+CABS547,Uzbekistan,Tashkent,Business Analytics,2,Full-time,0,73,2.0,0,5.8,9.1,65,Data Analytics,6700,1
+CABS548,Turkmenistan,Ashgabat,Entrepreneurship,1,Full-time,1,94,13.6,0,4.8,6.6,79,Marketing,3300,1
+CABS549,Kazakhstan,Shymkent,Business Analytics,1,Full-time,1,90,12.5,0,6.1,5.0,82,Data Analytics,4300,1
+CABS550,Tajikistan,Kulob,Finance,3,Full-time,1,82,10.0,0,7.4,7.3,76,Banking,3900,1
+CABS551,Uzbekistan,Samarkand,Finance,3,Part-time,0,84,7.2,1,5.6,6.3,69,Entrepreneurship,5450,1
+CABS552,Turkmenistan,Turkmenabat,Business Analytics,2,Part-time,0,68,9.0,0,9.4,5.4,64,Banking,5400,1
+CABS553,Uzbekistan,Samarkand,Management,1,Full-time,0,65,8.7,0,8.2,5.3,60,Operations,5650,1
+CABS554,Uzbekistan,Tashkent,Business Analytics,3,Part-time,0,85,8.4,0,6.2,6.5,77,Banking,5300,1
+CABS555,Kazakhstan,Astana,Management,2,Full-time,0,69,14.4,1,6.8,5.2,70,Entrepreneurship,6500,1
+CABS556,Kazakhstan,Almaty,Finance,2,Full-time,0,80,13.1,0,9.3,6.2,71,Banking,5750,1
+CABS557,Kazakhstan,Shymkent,Management,1,Full-time,1,85,6.0,0,3.8,7.7,78,Entrepreneurship,3650,1
+CABS558,Kazakhstan,Shymkent,Business Analytics,4,Part-time,0,73,13.5,1,6.7,6.5,70,Banking,4850,1
+CABS559,Kyrgyzstan,Jalal-Abad,Business Analytics,1,Full-time,1,89,15.8,0,6.2,7.4,79,Consulting,4150,1
+CABS560,Uzbekistan,Samarkand,Marketing,4,Full-time,1,86,6.4,1,7.5,7.0,79,Consulting,3150,1
+CABS561,Kazakhstan,Astana,Business Analytics,1,Part-time,0,68,10.1,0,7.0,7.7,67,Data Analytics,4700,1
+CABS562,Kyrgyzstan,Jalal-Abad,Entrepreneurship,1,Part-time,0,68,8.1,0,6.8,7.2,65,Entrepreneurship,4500,1
+CABS563,Tajikistan,Dushanbe,Finance,4,Full-time,1,89,14.0,0,6.6,7.1,82,Data Analytics,3850,1
+CABS564,Kazakhstan,Almaty,Marketing,1,Full-time,0,91,7.5,0,5.2,8.8,78,Consulting,4950,1
+CABS565,Tajikistan,Dushanbe,Business Analytics,1,Full-time,0,77,2.6,0,6.4,8.2,68,Data Analytics,6800,1
+CABS566,Uzbekistan,Tashkent,Finance,1,Full-time,0,63,6.5,1,6.2,7.6,59,Data Analytics,6800,1
+CABS567,Tajikistan,Dushanbe,Finance,4,Full-time,0,78,8.4,1,6.5,7.5,73,Entrepreneurship,6800,1
+CABS568,Turkmenistan,Mary,Finance,4,Full-time,0,91,8.1,1,6.8,5.8,72,Entrepreneurship,6400,1
+CABS569,Turkmenistan,Ashgabat,Marketing,1,Full-time,1,96,12.2,0,6.0,7.1,89,Operations,3300,1
+CABS570,Kyrgyzstan,Bishkek,Marketing,1,Full-time,0,91,5.8,0,7.3,6.1,71,Marketing,6050,1
+CABS571,Kyrgyzstan,Jalal-Abad,Business Analytics,3,Full-time,0,81,13.2,0,6.9,8.0,67,Banking,7050,1
+CABS572,Turkmenistan,Turkmenabat,Marketing,4,Part-time,0,68,11.3,1,7.3,5.8,68,Consulting,4900,1
+CABS573,Turkmenistan,Mary,Finance,1,Part-time,0,76,9.6,0,7.3,5.4,77,Banking,4900,1
+CABS574,Turkmenistan,Mary,Finance,1,Part-time,0,91,12.3,0,7.7,7.4,85,Banking,5250,1
+CABS575,Turkmenistan,Mary,Finance,4,Full-time,0,75,10.5,0,9.0,3.5,75,Entrepreneurship,6450,1
+CABS576,Tajikistan,Khujand,Management,1,Full-time,0,76,12.3,0,6.3,7.2,68,Operations,5200,1
+CABS577,Uzbekistan,Samarkand,Business Analytics,4,Full-time,0,97,7.6,1,7.3,3.8,79,Banking,6650,1
+CABS578,Tajikistan,Khujand,Marketing,3,Full-time,0,76,6.4,0,7.1,6.9,63,Marketing,6350,1
+CABS579,Uzbekistan,Bukhara,Marketing,2,Full-time,0,97,6.5,0,7.5,6.8,75,Marketing,5850,1
+CABS580,Uzbekistan,Bukhara,Finance,4,Full-time,0,77,10.8,1,5.8,7.2,66,Banking,6800,1
+CABS581,Kyrgyzstan,Jalal-Abad,Business Analytics,1,Full-time,0,89,5.7,0,6.8,8.6,72,Consulting,6550,1
+CABS582,Tajikistan,Kulob,Management,2,Full-time,1,88,12.8,0,6.3,6.7,78,Banking,3450,1
+CABS583,Uzbekistan,Samarkand,Management,2,Full-time,0,62,6.8,0,7.7,6.7,66,Operations,5950,1
+CABS584,Kyrgyzstan,Osh,Finance,3,Full-time,0,82,8.7,1,6.6,6.5,75,Consulting,6050,1
+CABS585,Uzbekistan,Tashkent,Entrepreneurship,1,Full-time,1,78,8.5,0,5.6,6.4,74,Entrepreneurship,2850,1
+CABS586,Uzbekistan,Tashkent,Business Analytics,4,Full-time,1,80,9.7,1,7.2,5.7,71,Banking,4600,1
+CABS587,Turkmenistan,Mary,Business Analytics,3,Full-time,0,78,9.7,0,6.8,8.7,72,Operations,6950,1
+CABS588,Turkmenistan,Mary,Management,1,Full-time,1,76,7.5,0,6.1,9.7,72,Consulting,3150,1
+CABS589,Uzbekistan,Bukhara,Management,3,Part-time,1,83,11.2,1,5.4,7.0,81,Entrepreneurship,2700,1
+CABS590,Uzbekistan,Samarkand,Business Analytics,2,Full-time,1,93,11.5,1,6.0,5.7,87,Data Analytics,4150,1
+CABS591,Uzbekistan,Bukhara,Management,1,Full-time,1,88,14.2,0,6.7,7.5,86,Operations,3600,1
+CABS592,Tajikistan,Kulob,Finance,3,Full-time,1,79,5.7,0,7.1,6.6,69,Banking,4150,1
+CABS593,Uzbekistan,Samarkand,Business Analytics,2,Full-time,0,71,13.2,0,7.5,7.0,61,Banking,6850,1
+CABS594,Tajikistan,Dushanbe,Finance,3,Full-time,1,90,14.5,1,5.9,10.0,78,Banking,4000,1
+CABS595,Uzbekistan,Samarkand,Marketing,1,Full-time,0,77,10.2,0,6.3,4.3,73,Consulting,6100,1
+CABS596,Turkmenistan,Turkmenabat,Business Analytics,2,Part-time,0,89,6.8,0,6.9,7.7,73,Banking,5500,1
+CABS597,Kyrgyzstan,Osh,Finance,2,Full-time,0,76,10.6,1,7.6,5.4,67,Entrepreneurship,6500,1
+CABS598,Kyrgyzstan,Osh,Business Analytics,1,Full-time,1,90,11.6,0,5.0,7.2,88,Data Analytics,3900,1
+CABS599,Uzbekistan,Tashkent,Finance,2,Full-time,0,83,10.7,0,5.2,7.1,78,Data Analytics,7000,1
+CABS600,Uzbekistan,Samarkand,Business Analytics,1,Full-time,1,85,8.4,0,4.0,6.1,76,Banking,4350,1
